@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MatchaMood - katalog dan pemesanan minuman matcha kekinian.">
+  <title>MatchaMood | Katalog &amp; Pemesanan Minuman Matcha Kekinian</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <!-- Custom CSS (eksternal) -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER + NAVBAR ================= -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg mm-navbar fixed-top">
+      <div class="container">
+        <a class="navbar-brand mm-brand" href="#beranda">
+          <span class="mm-brand-dot" aria-hidden="true"></span>MatchaMood
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama"
+          aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu navigasi">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#keunggulan">Keunggulan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cara-pesan">Cara Pesan</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-mm" href="#pesan">Pesan Sekarang</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section id="beranda" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <p class="hero-tag">Matcha asli Uji, Jepang</p>
+            <h1 class="hero-title">Mood bagus dimulai dari satu gelas matcha.</h1>
+            <p class="hero-text">
+              Pilih minuman matcha favoritmu, atur level manis dan topping,
+              lalu pesan dari mana saja. Dibuat segar setelah kamu klik pesan.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#menu" class="btn btn-mm btn-lg">Lihat Menu</a>
+              <a href="#cara-pesan" class="btn btn-mm-outline btn-lg">Cara Pesan</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <img src="images/img1.jpeg" class="img-fluid hero-img"
+                alt="Segelas iced matcha latte dengan susu oat di atas meja kayu">
+              <div class="hero-badge">
+                <strong>4.9</strong>
+                <span>rating dari 1.200+ pelanggan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ALERT PROMO ================= -->
+    <section class="promo-strip" aria-label="Informasi promo">
+      <div class="container">
+        <div class="alert alert-mm mb-0 d-flex align-items-center gap-2" role="alert">
+          <strong>Promo November:</strong>
+          <span>Gratis upgrade ukuran Large untuk pembelian 2 minuman. Berlaku sampai 30 November 2026.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATALOG MENU (6 CARD) ================= -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Menu Matcha Kekinian</h2>
+          <p>Enam racikan andalan kami. Klik <em>Pesan</em> untuk langsung memilih minuman.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/img1.jpeg" class="card-img-top" alt="Iced Matcha Latte dengan susu segar">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Best Seller</span>
+                <h3 class="card-title">Iced Matcha Latte</h3>
+                <p class="card-text">Matcha ceremonial dengan susu segar dan es batu. Rasa klasik yang seimbang.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 28.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Iced Matcha Latte" data-harga="Rp 28.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/strowberi.png" class="card-img-top"
+                alt="Strawberry Matcha dengan lapisan puree stroberi merah muda">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Viral</span>
+                <h3 class="card-title">Strawberry Matcha</h3>
+                <p class="card-text">Puree stroberi di dasar gelas, ditutup susu dan matcha. Aduk sebelum minum.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 32.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Strawberry Matcha" data-harga="Rp 32.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/Matcha Coconut Cloud 1.png" class="card-img-top"
+                alt="Coconut Matcha dengan air kelapa dan serutan kelapa">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Segar</span>
+                <h3 class="card-title">Coconut Matcha</h3>
+                <p class="card-text">Matcha dicampur air kelapa muda. Ringan, cocok diminum siang hari.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 30.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Coconut Matcha" data-harga="Rp 30.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/claouds.png" class="card-img-top" alt="Matcha Cloud dengan topping krim keju tebal">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Creamy</span>
+                <h3 class="card-title">Matcha Cloud</h3>
+                <p class="card-text">Matcha latte dengan topping krim keju asin yang lembut dan gurih.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 35.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Matcha Cloud" data-harga="Rp 35.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/honkir.png" class="card-img-top"
+                alt="Matcha Hojicha Swirl dengan dua warna hijau dan cokelat">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Baru</span>
+                <h3 class="card-title">Matcha Hojicha Swirl</h3>
+                <p class="card-text">Perpaduan matcha dan hojicha panggang. Aroma karamel, rasa tidak terlalu pahit.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 34.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Matcha Hojicha Swirl"
+                    data-harga="Rp 34.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card mm-card h-100">
+              <img src="images/borwn.png" class="card-img-top" alt="Matcha Brown Sugar Boba dengan mutiara hitam">
+              <div class="card-body d-flex flex-column">
+                <span class="badge mm-badge mb-2 align-self-start">Favorit</span>
+                <h3 class="card-title">Matcha Brown Sugar Boba</h3>
+                <p class="card-text">Matcha latte dengan boba kenyal dan sirup gula aren. Manis dan mengenyangkan.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <span class="price">Rp 33.000</span>
+                  <button type="button" class="btn btn-mm btn-sm btn-order" data-bs-toggle="modal"
+                    data-bs-target="#modalPesan" data-produk="Matcha Brown Sugar Boba"
+                    data-harga="Rp 33.000">Pesan</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEUNGGULAN ================= -->
+    <section id="keunggulan" class="section section-tint">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <img src="images/barista.png" class="img-fluid rounded-img"
+              alt="Barista mengocok matcha dengan chasen bambu">
+          </div>
+          <div class="col-lg-7">
+            <h2>Kenapa MatchaMood?</h2>
+            <p class="lead-mm">Kami fokus pada satu hal: matcha yang enak dan konsisten di setiap gelas.</p>
+            <ul class="check-list">
+              <li><strong>Bubuk matcha asli Uji.</strong> Dipesan langsung dari petani teh di Kyoto.</li>
+              <li><strong>Level manis bisa diatur.</strong> Dari 0% sampai 100% sesuai selera.</li>
+              <li><strong>Pilihan susu.</strong> Susu sapi, oat, atau almond tanpa biaya tambahan.</li>
+              <li><strong>Dibuat saat dipesan.</strong> Tidak ada minuman stok yang disimpan.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CARA PESAN ================= -->
+    <section id="cara-pesan" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Cara Pesan</h2>
+          <p>Empat langkah, tidak sampai dua menit.</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <ol class="steps-list">
+              <li><strong>Pilih minuman</strong> dari menu di atas, lalu klik tombol Pesan.</li>
+              <li><strong>Isi data pemesan</strong> pada formulir: nama, email, ukuran, dan level manis.</li>
+              <li><strong>Kirim pesanan.</strong> Kami kirim konfirmasi ke email kamu.</li>
+              <li><strong>Ambil atau tunggu diantar.</strong> Estimasi 15 sampai 30 menit.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORM PEMESANAN ================= -->
+    <section id="pesan" class="section section-tint">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="form-panel">
+              <h2>Form Pemesanan</h2>
+              <p class="mb-4">Semua kolom bertanda <span class="req">*</span> wajib diisi.</p>
+
+              <div id="alertSukses" class="alert alert-success d-none" role="alert">
+                Pesanan berhasil dikirim. Cek email kamu untuk konfirmasi.
+              </div>
+
+              <form id="formPesan" action="#" method="post" novalidate>
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label for="nama" class="form-label">Nama lengkap <span class="req">*</span></label>
+                    <input type="text" class="form-control" id="nama" name="nama" placeholder="Contoh: Rina Putri"
+                      required minlength="3">
+                    <div class="invalid-feedback">Isi nama minimal 3 huruf.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email <span class="req">*</span></label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com"
+                      required>
+                    <div class="invalid-feedback">Masukkan alamat email yang valid.</div>
+                  </div>
+
+                  <div class="col-md-8">
+                    <label for="produk" class="form-label">Pilih minuman <span class="req">*</span></label>
+                    <select class="form-select" id="produk" name="produk" required>
+                      <option value="" selected disabled>-- Pilih minuman --</option>
+                      <option>Iced Matcha Latte</option>
+                      <option>Strawberry Matcha</option>
+                      <option>Coconut Matcha</option>
+                      <option>Matcha Cloud</option>
+                      <option>Matcha Hojicha Swirl</option>
+                      <option>Matcha Brown Sugar Boba</option>
+                    </select>
+                    <div class="invalid-feedback">Pilih salah satu minuman.</div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label for="jumlah" class="form-label">Jumlah <span class="req">*</span></label>
+                    <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="20" value="1"
+                      required>
+                    <div class="invalid-feedback">Jumlah 1 sampai 20.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <fieldset>
+                      <legend class="form-label">Ukuran <span class="req">*</span></legend>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ukuran" id="ukuranR" value="Regular"
+                          required>
+                        <label class="form-check-label" for="ukuranR">Regular (360 ml)</label>
+                      </div>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="ukuran" id="ukuranL" value="Large" required>
+                        <label class="form-check-label" for="ukuranL">Large (500 ml) +Rp 5.000</label>
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <div class="col-12">
+                    <fieldset>
+                      <legend class="form-label">Topping tambahan</legend>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="topBoba" name="topping" value="Boba">
+                        <label class="form-check-label" for="topBoba">Boba</label>
+                      </div>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="topCream" name="topping" value="Krim keju">
+                        <label class="form-check-label" for="topCream">Krim keju</label>
+                      </div>
+                      <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" id="topJelly" name="topping" value="Jelly">
+                        <label class="form-check-label" for="topJelly">Jelly</label>
+                      </div>
+                    </fieldset>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="catatan" class="form-label">Catatan</label>
+                    <textarea class="form-control" id="catatan" name="catatan" rows="3"
+                      placeholder="Contoh: less sugar, susu oat"></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="setuju" required>
+                      <label class="form-check-label" for="setuju">
+                        Data pesanan saya sudah benar <span class="req">*</span>
+                      </label>
+                      <div class="invalid-feedback">Centang untuk melanjutkan.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-mm btn-lg w-100">Kirim Pesanan</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MODAL PESAN CEPAT ================= -->
+  <div class="modal fade" id="modalPesan" tabindex="-1" aria-labelledby="modalPesanLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content mm-modal">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalPesanLabel">Konfirmasi Pilihan</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-1">Kamu memilih:</p>
+          <p class="modal-produk" id="modalProduk">-</p>
+          <p class="modal-harga" id="modalHarga">-</p>
+          <p class="mb-0">Lanjut ke formulir untuk mengatur ukuran dan topping.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-mm-outline" data-bs-dismiss="modal">Batal</button>
+          <button type="button" class="btn btn-mm" id="modalLanjut">Lanjut Isi Form</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <h2 class="footer-title">Jam Buka</h2>
+          <ul class="list-unstyled mb-0 jam-buka">
+            <li>Senin - Jumat: 09.00 - 21.00</li>
+            <li>Sabtu - Minggu: 10.00 - 22.00</li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <h2 class="footer-title">Kontak</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="mailto:halo@matchamood.id">halo@matchamood.id</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">@matchamood.id</a></li>
+            <li>Jl. Melati No. 12, Jawa Barat</li>
+          </ul>
+        </div>
+
+      </div>
+      <p class="footer-copy">&copy; 2026 MatchaMood. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Isi modal sesuai tombol Pesan yang diklik
+    const modalPesan = document.getElementById('modalPesan');
+    let produkDipilih = '';
+    modalPesan.addEventListener('show.bs.modal', function (e) {
+      const btn = e.relatedTarget;
+      produkDipilih = btn.getAttribute('data-produk');
+      document.getElementById('modalProduk').textContent = produkDipilih;
+      document.getElementById('modalHarga').textContent = btn.getAttribute('data-harga');
+    });
+    // Tombol "Lanjut Isi Form": tutup modal, lalu scroll ke bagian form
+    let menujuForm = false;
+    document.getElementById('modalLanjut').addEventListener('click', function () {
+      document.getElementById('produk').value = produkDipilih; // isi otomatis dropdown
+      menujuForm = true;
+      bootstrap.Modal.getInstance(modalPesan).hide();
+    });
+    // Scroll dijalankan setelah modal benar-benar tertutup
+    modalPesan.addEventListener('hidden.bs.modal', function () {
+      if (menujuForm) {
+        menujuForm = false;
+        document.getElementById('pesan').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(function () { document.getElementById('nama').focus({ preventScroll: true }); }, 600);
+      }
+    });
+
+    // Validasi HTML5 + alert sukses
+    const form = document.getElementById('formPesan');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        e.stopPropagation();
+        form.classList.add('was-validated');
+        return;
+      }
+      document.getElementById('alertSukses').classList.remove('d-none');
+      form.reset();
+      form.classList.remove('was-validated');
+      window.scrollTo({ top: document.getElementById('pesan').offsetTop - 80, behavior: 'smooth' });
+    });
+  </script>
+</body>
+
+</html>

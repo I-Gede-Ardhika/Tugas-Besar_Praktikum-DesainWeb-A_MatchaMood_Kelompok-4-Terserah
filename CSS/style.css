@@ -1,0 +1,570 @@
+/* =========================================================
+   MatchaMood - style.css
+   Palet: matcha, pistachio, hutan, stroberi
+   Font : Fredoka (judul), DM Sans (isi)
+   ========================================================= */
+
+:root {
+  --matcha: #6B9A3A;
+  --matcha-dark: #4A7226;
+  --forest: #1E3A28;
+  --pistachio: #EAF3D6;
+  --mint-white: #F8FBF2;
+  --berry: #F0688A;
+  --ink: #22301F;
+  --muted: #5F6F5A;
+  --radius: 18px;
+}
+
+/* ---------- Dasar ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.footer-brand {
+  font-family: "Fredoka", "DM Sans", sans-serif;
+  color: var(--forest);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--matcha-dark);
+}
+
+a:hover {
+  color: var(--forest);
+}
+
+:focus-visible {
+  outline: 3px solid var(--berry);
+  outline-offset: 3px;
+}
+
+/* ---------- Tombol ---------- */
+.btn-mm {
+  background: var(--forest);
+  color: #fff;
+  border: 2px solid var(--forest);
+  border-radius: 999px;
+  font-weight: 700;
+  padding: .5rem 1.4rem;
+  transition: background .2s, transform .2s;
+}
+
+.btn-mm:hover,
+.btn-mm:focus {
+  background: var(--matcha-dark);
+  border-color: var(--matcha-dark);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.btn-mm.btn-sm {
+  padding: .3rem 1.1rem;
+}
+
+.btn-mm-outline {
+  background: transparent;
+  color: var(--forest);
+  border: 2px solid var(--forest);
+  border-radius: 999px;
+  font-weight: 700;
+  padding: .5rem 1.4rem;
+  transition: background .2s, color .2s;
+}
+
+.btn-mm-outline:hover {
+  background: var(--forest);
+  color: #fff;
+}
+
+/* ---------- Navbar ---------- */
+.mm-navbar {
+  background: rgba(248, 251, 242, .94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #dfe9cc;
+  padding: .7rem 0;
+}
+
+.mm-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.mm-brand-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--matcha);
+  box-shadow: 6px 4px 0 var(--berry);
+  margin-right: 6px;
+}
+
+.mm-navbar .nav-link {
+  color: var(--forest);
+  font-weight: 500;
+  position: relative;
+}
+
+.mm-navbar .nav-link:hover {
+  color: var(--matcha-dark);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 9rem 0 5rem;
+  background:
+    radial-gradient(circle at 85% 20%, var(--pistachio) 0, transparent 45%),
+    var(--mint-white);
+}
+
+.hero-tag {
+  display: inline-block;
+  background: var(--pistachio);
+  color: var(--matcha-dark);
+  font-weight: 700;
+  padding: .35rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+  font-size: .95rem;
+}
+
+.hero-title {
+  font-size: clamp(2.3rem, 5.5vw, 3.9rem);
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+
+.hero-text {
+  font-size: 1.12rem;
+  color: var(--muted);
+  max-width: 34rem;
+  margin-bottom: 1.8rem;
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 200px 200px var(--radius) var(--radius);
+  background: linear-gradient(160deg, var(--matcha), var(--pistachio));
+}
+
+.hero-badge {
+  position: absolute;
+  left: -10px;
+  bottom: 28px;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: .8rem 1.1rem;
+  box-shadow: 0 10px 28px rgba(30, 58, 40, .18);
+  display: flex;
+  flex-direction: column;
+  max-width: 190px;
+}
+
+.hero-badge strong {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.8rem;
+  color: var(--berry);
+  line-height: 1;
+}
+
+.hero-badge span {
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+/* ---------- Alert promo ---------- */
+.promo-strip {
+  padding: 1.2rem 0 0;
+}
+
+.alert-mm {
+  background: var(--berry);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: .9rem 1.3rem;
+  flex-wrap: wrap;
+}
+
+.alert-mm strong {
+  color: #fff;
+}
+
+/* ---------- Section ---------- */
+.section {
+  padding: 5rem 0;
+}
+
+.section-tint {
+  background: var(--mint-white);
+}
+
+.section-head {
+  max-width: 38rem;
+  margin-bottom: 2.6rem;
+}
+
+.section h2,
+.form-panel h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 600;
+}
+
+.section-head p {
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+/* ---------- Card menu ---------- */
+.mm-card {
+  border: none;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--mint-white);
+  box-shadow: 0 6px 20px rgba(30, 58, 40, .08);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.mm-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(30, 58, 40, .16);
+}
+
+.mm-card .card-img-top {
+  height: 230px;
+  object-fit: cover;
+  background: linear-gradient(160deg, var(--matcha), var(--pistachio));
+}
+
+.mm-card .card-body {
+  padding: 1.4rem;
+}
+
+.mm-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.mm-card .card-text {
+  color: var(--muted);
+  font-size: .96rem;
+}
+
+.mm-badge {
+  background: var(--pistachio);
+  color: var(--matcha-dark);
+  font-weight: 700;
+  border-radius: 999px;
+  padding: .4rem .8rem;
+}
+
+.price {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+/* ---------- Keunggulan ---------- */
+.rounded-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--matcha), var(--pistachio));
+}
+
+.lead-mm {
+  font-size: 1.12rem;
+  color: var(--muted);
+  margin-bottom: 1.4rem;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.check-list li {
+  position: relative;
+  padding: .55rem 0 .55rem 2.3rem;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .85rem;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: var(--matcha);
+  box-shadow: inset 0 0 0 5px var(--pistachio);
+}
+
+/* ---------- Cara pesan ---------- */
+.steps-list {
+  list-style: none;
+  counter-reset: langkah;
+  padding: 0;
+  margin: 0;
+}
+
+.steps-list li {
+  counter-increment: langkah;
+  position: relative;
+  padding: 1rem 1.2rem 1rem 4.2rem;
+  margin-bottom: .9rem;
+  background: var(--mint-white);
+  border-radius: var(--radius);
+}
+
+.steps-list li::before {
+  content: counter(langkah);
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: var(--forest);
+  color: #fff;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+}
+
+/* ---------- Form ---------- */
+.form-panel {
+  background: #fff;
+  border-radius: 28px;
+  padding: 2.5rem;
+  box-shadow: 0 12px 36px rgba(30, 58, 40, .1);
+}
+
+.form-label,
+legend.form-label {
+  font-weight: 700;
+  font-size: 1rem;
+  float: none;
+  margin-bottom: .4rem;
+}
+
+.req {
+  color: var(--berry);
+}
+
+.form-control,
+.form-select {
+  border: 2px solid #d6e3bf;
+  border-radius: 12px;
+  padding: .65rem .9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--matcha);
+  box-shadow: 0 0 0 .22rem rgba(107, 154, 58, .25);
+}
+
+.form-check-input:checked {
+  background-color: var(--matcha-dark);
+  border-color: var(--matcha-dark);
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Modal ---------- */
+.mm-modal {
+  border: none;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.mm-modal .modal-header {
+  background: var(--pistachio);
+  border: none;
+}
+
+.mm-modal .modal-footer {
+  border: none;
+}
+
+.modal-produk {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--forest);
+  margin-bottom: 0;
+}
+
+.modal-harga {
+  color: var(--berry);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* ---------- Footer (compact, rata tengah) ---------- */
+.site-footer {
+  background: var(--forest);
+  color: #d8e6c8;
+  padding: 2rem 0 .8rem;
+  font-size: .95rem;
+  line-height: 1.5;
+  text-align: center;
+  /* semua teks di tengah */
+}
+
+.site-footer a {
+  color: #d8e6c8;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-title {
+  font-family: "Fredoka", sans-serif;
+  color: #fff;
+  font-size: 1.05rem;
+  margin-bottom: .4rem;
+}
+
+.site-footer li {
+  margin-bottom: .15rem;
+}
+
+/* Jam buka tidak boleh turun baris */
+.jam-buka li {
+  white-space: nowrap;
+}
+
+.footer-copy {
+  border-top: 1px solid rgba(255, 255, 255, .15);
+  margin: 1.2rem 0 0;
+  padding-top: .7rem;
+  font-size: .82rem;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+/* Tablet (<= 991px) */
+@media (max-width: 991.98px) {
+  .hero {
+    padding: 7.5rem 0 3.5rem;
+  }
+
+  .hero-img {
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius);
+  }
+
+  .hero-badge {
+    left: 14px;
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .mm-navbar .navbar-collapse {
+    padding: 1rem 0;
+  }
+}
+
+/* Smartphone (<= 575px) */
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .form-panel {
+    padding: 1.5rem 1.2rem;
+    border-radius: 20px;
+  }
+
+  .mm-card .card-img-top {
+    height: 200px;
+  }
+
+  .steps-list li {
+    padding-left: 3.8rem;
+  }
+}
+
+/* Hormati preferensi kurangi gerakan */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+
+/* ===== TABLET (576px - 991px): dua kolom berdampingan, rata tengah ===== */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .site-footer {
+    padding: 1.8rem 0 .8rem;
+  }
+
+  .site-footer .row {
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ===== SMARTPHONE (< 576px): kolom bertumpuk, jam satu baris ===== */
+@media (max-width: 575.98px) {
+  .site-footer {
+    padding: 1.5rem 0 .8rem;
+    font-size: .92rem;
+  }
+
+  .site-footer .row {
+    --bs-gutter-y: 1rem;
+  }
+}
+
+/* HP sangat kecil (< 360px): kecilkan sedikit agar jam tetap satu baris */
+@media (max-width: 359.98px) {
+  .site-footer {
+    font-size: .85rem;
+  }
+}
